@@ -1,4 +1,4 @@
-+++␍
++++
 title = "Artwork"
 sort_by = "date"
 transparent = true
