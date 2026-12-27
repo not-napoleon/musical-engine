@@ -25,8 +25,9 @@ theme = "catppuccin-mocha"
 [extra]
 # Put all your custom variables here
 menu = [
-    {url = "atom.xml", name = "Feed"},
-    {url = "https://github.com/gamingrobot/zallery", name = "Github"},
+    {url = "about", name = "About"},
+    # {url = "atom.xml", name = "Feed"},
+    # {url = "https://github.com/gamingrobot/zallery", name = "Github"},
 ]
 
 theme_color = "#313131" # color for browser
