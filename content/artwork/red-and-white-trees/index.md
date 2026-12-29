@@ -1,0 +1,13 @@
+
++++
+title = "Red and White Trees"
+description = ""
+date = 2023-12-21
+[taxonomies]
+tags = []
+[extra]
+thumbnail = "20231221 - Red and White Trees - web resolution.jpg"
++++
+
+{% <img src="20231221 - Red and White Trees - web resolution.jpg"> %}
+{% </img> %}
