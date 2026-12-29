@@ -1,10 +1,9 @@
-
 +++
 title = "Rose River Falls"
 description = ""
 date = 2017-02-18
 [taxonomies]
-tags = []
+tags = ["Waterfall"]
 [extra]
 thumbnail = "20170218 - Rose River Falls - web resolution.jpg"
 +++

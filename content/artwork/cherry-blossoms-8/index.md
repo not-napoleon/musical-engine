@@ -1,10 +1,9 @@
-
 +++
 title = "Cherry Blossoms 8"
 description = ""
 date = 2026-03-29
 [taxonomies]
-tags = []
+tags = ["Flowers", "Cherry Blossoms"]
 [extra]
 thumbnail = "20260329 - Cherry Blossoms 8 - web resolution.jpg"
 +++

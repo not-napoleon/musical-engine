@@ -3,7 +3,7 @@ title = "Buddha of Pennsylvania"
 description = ""
 date = 2021-10-16
 [taxonomies]
-tags = []
+tags = ["Autumn", "Human Objects"]
 [extra]
 thumbnail = "./Gallery - 20221024 - Buddha of Pennsylvania - web resolution.jpg"
 +++

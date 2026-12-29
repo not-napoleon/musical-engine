@@ -1,10 +1,9 @@
-
 +++
 title = "IDK, more cherry blossoms"
 description = ""
 date = 2026-04-03
 [taxonomies]
-tags = []
+tags = ["Cherry Blossoms", "Flowers"]
 [extra]
 thumbnail = "20260403 - IDK more cherry blossoms - web resolution.jpg"
 +++

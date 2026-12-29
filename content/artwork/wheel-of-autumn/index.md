@@ -1,10 +1,9 @@
-
 +++
 title = "Wheel of Autumn"
 description = ""
 date = 2024-10-17
 [taxonomies]
-tags = []
+tags = ["Autumn", "Tree Portrait"]
 [extra]
 thumbnail = "20241017 - Wheel of Autumn - web resolution.jpg"
 +++

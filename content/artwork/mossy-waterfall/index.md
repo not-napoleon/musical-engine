@@ -1,10 +1,9 @@
-
 +++
 title = "Mossy Waterfall"
 description = ""
 date = 2024-08-28
 [taxonomies]
-tags = []
+tags = ["Moss", "Macro", "Waterfall"]
 [extra]
 thumbnail = "20240828 - Mossy Waterfall - web resolution.jpg"
 +++

@@ -1,10 +1,9 @@
-
 +++
 title = "Fern with Water Drop"
 description = ""
 date = 2024-08-28
 [taxonomies]
-tags = []
+tags = ["Ferns"]
 [extra]
 thumbnail = "20240828 - Fern with Water Drop - web resolution.jpg"
 +++

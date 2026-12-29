@@ -1,10 +1,9 @@
-
 +++
 title = "Frozen waterfall"
 description = ""
 date = 2020-02-15
 [taxonomies]
-tags = []
+tags = ["Waterfall", "Winter"]
 [extra]
 thumbnail = "20200215 - Frozen waterfall - web resolution.jpg"
 +++

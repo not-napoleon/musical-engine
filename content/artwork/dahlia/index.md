@@ -1,10 +1,9 @@
-
 +++
 title = "Dahlia"
 description = ""
 date = 2025-11-02
 [taxonomies]
-tags = []
+tags = ["Flowers"]
 [extra]
 thumbnail = "20251102 - Dahlia - web resolution.jpg"
 +++

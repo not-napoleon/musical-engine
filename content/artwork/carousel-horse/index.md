@@ -1,10 +1,9 @@
-
 +++
 title = "Carousel Horse"
 description = ""
 date = 2026-09-06
 [taxonomies]
-tags = []
+tags = ["Human Objects"]
 [extra]
 thumbnail = "20260906 - Carousel Horse - web resolution.jpg"
 +++
